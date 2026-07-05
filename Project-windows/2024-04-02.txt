@@ -1,0 +1,9 @@
+Sales Summary Report:
+Product: MOUSE
+  Quantity Sold: 22 = Total Revenue: 220,000.00
+Product: Customer Name: null nullPS1
+  Quantity Sold: 2 = Total Revenue: 31,800.00
+Product: PS2
+  Quantity Sold: 23 = Total Revenue: 434,700.00
+
+Total Revenue: 686,500.00

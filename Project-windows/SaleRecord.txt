@@ -1,0 +1,18 @@
+PS1 - Price: 15900.0 - Quantity: 1 - Total Price: 15900.0
+PS2 - Price: 18900.0 - Quantity: 10 - Total Price: 189000.0
+PEN - Price: 40.0 - Quantity: 30 - Total Price: 1200.0
+MOUSE - Price: 10000.0 - Quantity: 12 - Total Price: 120000.0
+
+Customer Name: DD SDsd
+Employee Name : Satan Lucifer
+
+Total Price: 326100.0
+
+PS1 - Price: 15900.0 - Quantity: 12 - Total Price: 190800.0
+PS2 - Price: 18900.0 - Quantity: 1 - Total Price: 18900.0
+
+Customer Name : Test Number
+Employee Name : Satan Lucifer
+
+Total Price: 535800.0
+
